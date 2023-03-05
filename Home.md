@@ -8,4 +8,11 @@ a file format standard describes a way of organizing various elements
 ##### commands
 - arm-none-eabi-objdump
 
-![](./pics/wiki_objdump1.png)
+#### Startup file
+
+```
+the startup file is responsible for setting up the right environment for the main user code to run
+code written in startup file runs before main
+startup file may include something related to the target processor
+and is responsible of .data .bss initialization in RAM
+```
